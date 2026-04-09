@@ -1,6 +1,6 @@
 ## Telnet Interface Automated Monitor
 
-This Python-based utility automates the process of connecting to multiple network devices through a central gateway. It executes status commands, captures terminal output, and renders the results into high-contrast images for professional documentation and quick visual audits currently use at NA.
+This Python-based utility automates the process of connecting to multiple network devices through a central gateway. It executes status commands, captures terminal output, and renders the results into high-contrast images for professional documentation and quick visual audits currently use at Nanox Philippines Inc.
 
 ---
 
